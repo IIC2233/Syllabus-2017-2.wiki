@@ -4,7 +4,7 @@
 
 Ante cualquier error/duda que tengas **¡no dudes en avisarnos a través del foro!** 
 
-Una vez que termines las instalaciones recuerda revisar que puedes usar los programas desde consola y que la versión de Python es la correcta: `3.5.x`
+Una vez que termines las instalaciones recuerda revisar que puedes usar los programas desde consola y que la versión de Python es la correcta: `3.6.x`
 
 Puedes verificar la versión de python con los siguientes comandos:
 
@@ -52,9 +52,9 @@ git config --global color.ui auto
 ```
 
 
-## [Python 3.5.x](https://www.python.org/)
+## [Python 3.6.x](https://www.python.org/)
 
-Recomendamos **remover la versión de Python usada en Introducción a la Programación**. En este curso usaremos Python 3.5 :snake:
+Recomendamos **remover la versión de Python usada en Introducción a la Programación**. En este curso usaremos Python 3.6 :snake:
 
 ### Windows
 

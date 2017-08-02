@@ -44,9 +44,7 @@ El curso es de modalidad presencial por lo que las actividades no se pueden hace
 
 * **Llevo varias notas 1.0 porque no sabía usar *git* pero hice todas las actividades a tiempo, ¿Puedo recorregir?**
 
-No, pues las condiciones son claras: Las entregas son sólo por *git*, con excepción de la primera actividad. Habrá una ayudantía para que aprender a utilizar *git*, pero finalmente recae en cada alumno la responsabilidad de aprender cómo se usa y de pedir ayuda oportunamente.
-
-
+No, pues las condiciones son claras: Las entregas son sólo por *git*. En la primera clase les explicaremos cómo funciona *git*, pero finalmente recae en cada alumno la responsabilidad de aprender cómo se usa y de pedir ayuda oportunamente.
 
 ### Tareas
 

@@ -1,10 +1,10 @@
-Bienvenidos al curso de Programación Avanzada. Este curso está especialmente estructurado para maximizar el aprendizaje y esta guía les ayudará a inducirse en este proceso.
+Bienvenidos al curso de Programación Avanzada. Este curso está especialmente estructurado para maximizar el aprendizaje y esta guía les ayudará a introducirse en este proceso.
 
 A menos que sepas bien como es este curso te recomendamos leer esta guía en el orden en que está.
 
 ### Disclaimer
 
-Esta guía está entendida como una orientación. Su exactitud no está garantizada.
+Esta guía está entendida como una orientación. Su exactitud no está garantizada. Si tienes dudas, pregunta en las issues de este repositorio.
 
 ### Contenidos
 
@@ -16,14 +16,14 @@ Esta guía está entendida como una orientación. Su exactitud no está garantiz
 
 ### Cuerpo de Ayudantes
 
-Los ayudantes tienen una estructura organizativa que permiten que este curso funcione. En general se dividen en las siguientes áreas:
+Los ayudantes se dividen en dos grupos:
 
 - **Docencia:** Se preocupan de revisar las evaluaciones escritas y las actividades del curso, de las ayudantías y del material de apoyo extra al material de clases.
 - **Tareas:** Se preocupan de crear y revisar las tareas del curso.
 
-Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Andrés Fernandez ([@andresfdezc](https://github.com/andresfdezc)) y Florencia Valladares ([@fvr1](https://github.com/fvr1)), mientras que para el área de tareas son Florencia Barrios ([@flobarrios](https://github.com/flobarrios)) y Rodolfo Palma ([@rpalmaotero](https://github.com/rpalmaotero)). En ambas áreas cada encargado tiene las mismas responsabilidades.
+Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Andrés Fernandez ([@andresfdezc](https://github.com/andresfdezc)) y Joaquin Tagle ([@jtagle2](https://github.com/jtagle2)), mientras que para el área de tareas son Stephanie Chau ([@stephichau](https://github.com/stephichau)) y Fernando Pieressa ([@FernandoPieressa](https://github.com/FernandoPieressa) ). En ambas áreas cada encargado tiene las mismas responsabilidades.
 
-Además existen un coordinador general, Bastián Mavrakis ([@bamavrakis](https://github.com/bamavrakis)). Sus responsabilidades van desde las *políticas* del curso y del contacto con los profesores hasta coordinar la operación del curso.
+Además existen un coordinador general, Florencia Barrios ([@flobarrios](https://github.com/flobarrios)), que se encarga de coordinar las dos áreas junto a los profesores.
 
 ### Modalidad de las clases
 
@@ -37,7 +37,7 @@ Cada grupo deberá entregar su trabajo antes de la hora indicada, que generalmen
 
 ### Modalidad de entrega de actividades y tareas
 
-En este curso usamos **`git`** para todas las entregas, excepto la primera actividad. Es tu responsabilidad aprender a usar bien esta herramienta, aunque te ayudaremos.
+En este curso usamos **`git`** para todas las entregas. Es tu responsabilidad aprender a usar bien esta herramienta, aunque te ayudaremos.
 
 **No se admitirán entregas por otro medio o fuera de plazo.**
 
@@ -49,9 +49,7 @@ Esto depende del tipo de evaluación:
 
 Poco después del término del plazo de entrega verás una issue en tu repositorio privado indicando qué commit es el que se revisará para esa entrega. No la borres ni la cierres.
 
-Cuando se publiquen las notas, verás un post adicional en esa issue indicando tu nota desglosada según pauta con algunos comentarios. Además se entregará un medio de recorrección.
-
-Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de [este formulario](https://iic2233.github.io/recorreccion/). Tienes que recorregir en el plazo y forma indicada en su momento ya que no se aceptarán reclamos posteriores.
+Cuando se publiquen las notas, verás un post adicional en esa issue indicando tu nota desglosada según pauta con algunos comentarios. Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de [este formulario](https://iic2233.github.io/recorreccion/). Tienes que recorregir en el plazo ya que no se aceptarán reclamos posteriores.
 
 La respuesta a la recorrección estará nuevamente en la misma issue cuando esté lista.
 
@@ -63,14 +61,10 @@ Si detectas algún problema, incluso si es de tipo administrativo, deberás hace
 
 #### Apelación a recorrecciones
 
-Se podrá apelar al resultado de una recorrección hasta 3 días después de la publicación de los resultados. Esta apelación se realiza a través del formulario de recorrección. El resultado de esta instancia es inapelable.
-
-Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario, pues los jefes demorarán en procesar su solicitud y probablemente la corrección sea un poco más estricta.
+Si no estás de acuerdo con la recorrección deberás esperar hasta el día 4 de diciembre para corregir tu nota. Ese día será la recorrección final de todas las evaluaciones del curso.
 
 ### Cómo pedir ayuda
 
 La página de [issues](../issues) se utilizará como foro para preguntas. Si la pregunta es de contenido es muy probable que te conteste un docencio, mientras que si es de una tarea es probable que te conteste un tareo.
-
-**Envía un mail a un ayudante sólo cuando este te lo indique**. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
 
 Es importante que sigas las normas del foro. Para más detalles visita la [guía del foro](../wiki/Gu%C3%ADa-del-Foro)

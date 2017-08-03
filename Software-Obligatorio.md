@@ -43,7 +43,7 @@ Viene instalado por defecto :grin:
 
 ### Configuración de Git
 ```
-# [OPCIONAL] Para evitar ingresar nuestros datos una y otra vez...
+# Para evitar ingresar nuestros datos una y otra vez...
 git config --global user.name "NOMBRE APELLIDO"
 git config --global user.email correo@foo.com
 
@@ -58,7 +58,7 @@ Recomendamos **remover la versión de Python usada en Introducción a la Program
 
 ### Windows
 
-Otra vez, confiaremos en [el instalador que nos ofrece Python en su página](https://www.python.org/downloads/release/python-352/)
+Otra vez, confiaremos en [el instalador que nos ofrece Python en su página](https://www.python.org/downloads/)
 
 Instalaremos algunas de las librerías que usaremos en el curso
 ```
@@ -92,7 +92,13 @@ sudo pip3 install --upgrade matplotlib
 
 ### Mac OSX
 
-Para evitar problemas de versiones usemos [el instalador que nos ofrece Python en su página](https://www.python.org/downloads/release/python-352/)
+Para instalar Python, podemos usar **preferentemente** Homebrew:
+
+```
+brew install python3
+```
+
+Para evitar problemas de versiones, se puede usar [el instalador que nos ofrece Python en su página](https://www.python.org/downloads/)
 
 Instalaremos algunas de las librerías que usaremos en el curso
 ```

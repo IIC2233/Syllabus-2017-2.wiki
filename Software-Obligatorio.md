@@ -112,6 +112,10 @@ Puedes usar `pip` para instalar PyQt5 en Windows.
 ```
 pip3 install pyqt5
 ```
+Para obtener QtDesigner (para Windows viene por separado):
+```
+pip3 install pyqt5-tools
+```
 
 ## Linux
 

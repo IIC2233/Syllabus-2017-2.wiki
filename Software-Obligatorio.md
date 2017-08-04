@@ -63,7 +63,7 @@ Otra vez, confiaremos en [el instalador que nos ofrece Python en su página](htt
 Instalaremos algunas de las librerías que usaremos en el curso
 ```
 pip install --upgrade simpy
-pip install -i https://pypi.binstar.org/carlkl/simple numpy
+pip install numpy
 pip install --upgrade matplotlib
 ```
 
